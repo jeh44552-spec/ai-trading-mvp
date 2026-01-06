@@ -1,0 +1,26 @@
+# Python 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 데이터 및 로그 (용량이 크거나 개인적인 데이터)
+data/*.csv
+logs/
+tensorboard_logs/
+
+# 학습된 모델 파일 (대용량)
+models/saved_models/
+*.zip
+*.pkl
+
+# OS 관련
+.DS_Store
+Thumbs.db
+
+# 환경 설정
+.env
